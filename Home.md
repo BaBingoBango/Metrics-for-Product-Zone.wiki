@@ -4,5 +4,5 @@
 
 Please see the sidebar or the links below for a summary of the information you can find here.
 
-* [Support Center](https://github.com/BaBingoBango/One-Step-Ahead/wiki/Support-Center)
-* [Privacy Policy](https://github.com/BaBingoBango/One-Step-Ahead/wiki/Privacy-Policy)
+* [Support Center](https://github.com/BaBingoBango/Metrics-for-Product-Zone/wiki/Support-Center)
+* [Privacy Policy](https://github.com/BaBingoBango/Metrics-for-Product-Zone/wiki/Privacy-Policy)
