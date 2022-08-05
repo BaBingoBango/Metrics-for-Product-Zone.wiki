@@ -10,7 +10,7 @@ The only other case in which data leaves your device is if you choose to share y
 
 Using this model, any and all data sent off your device to the Internet is stored in your personal private database, which is managed by Apple and locked behind your Apple ID. This means that only you and those you invite with Sharing, not even Apple or the developer of Metrics, can view your data.
 
-When you share your data with Sharing, those you invite receive a “window” into your private database. In this way, specific individuals can access your data without comprising it for the whole world to see.
+When you share your data with Sharing, those you invite receive a “window” into your private database. In this way, specific individuals can access your data without compromising it for the whole world to see.
 
 Apple may also symbolicate crash logs and other diagnostic information and send it to the developer of One Step Ahead. Apple’s guidance on this data is as follows: "[This feature] [a]llows Apple to symbolicate crash logs and provide other diagnostic information. The symbol information is extracted from the debugging symbols (dSYM files) including in the archive, and is limited to function and methods (including inline functions), names and paths of source code files (for navigation), and line number information (for navigation)."
 
